@@ -3,7 +3,10 @@
   "version": "0.1.0",
   "description": "Tailwind CSS v4 font size scale with finer steps for Japanese typography",
   "license": "MIT",
-  "repository": "github:ceroan/kizami-typography",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ceroan/kizami-typography.git"
+  },
   "exports": {
     ".": "./index.css",
     "./scale.css": "./scale.css",
