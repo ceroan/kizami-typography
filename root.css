@@ -1,0 +1,17 @@
+@layer base {
+	html {
+		font-size: 100%;
+	}
+
+	@media (min-width: 390px) {
+		html {
+			font-size: 102.5%;
+		}
+	}
+
+	@media (min-width: 420px) {
+		html {
+			font-size: 104.375%;
+		}
+	}
+}
